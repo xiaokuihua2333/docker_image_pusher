@@ -35,3 +35,5 @@ superneed/global-radio
 mysql:8.0.41
 #CoCo Downloader
 markcxx/coco-downloader
+#drawio
+jgraph/drawio
