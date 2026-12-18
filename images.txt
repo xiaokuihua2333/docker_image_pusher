@@ -39,3 +39,4 @@ markcxx/coco-downloader
 jgraph/drawio
 #navidrome
 deluan/navidrome
+mereith/van-blog:latest
