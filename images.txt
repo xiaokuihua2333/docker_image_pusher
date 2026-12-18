@@ -1,7 +1,7 @@
 nginx
 louislam/uptime-kuma:2.3.2
 #微信公众号转RSS订阅
-cooderl/wewe-rss-sqlite
+#cooderl/wewe-rss-sqlite
 #私人导航页
 doxwant/gotab:latest
 #lunatv
@@ -13,7 +13,7 @@ vikiboss/60s:latest
 #Bilibili同步
 qq1582185982/bili-sync
 #种子
-linuxserver/jackett
+#linuxserver/jackett
 # JRE8
 eclipse-temurin:8-jre-alpine
 # JRE21
@@ -26,17 +26,17 @@ eclipse-temurin:25-jdk
 #itzg/minecraft-server
 #itzg/minecraft-server:2026.1.2
 #个人记账应用
-mayswind/ezbookkeeping
+#mayswind/ezbookkeeping
 #网络哨兵
-jokobsk/netalertx
+#jokobsk/netalertx
 #全球电台
-superneed/global-radio
+#superneed/global-radio
 #mysql
 mysql:8.0.41
 #CoCo Downloader
-markcxx/coco-downloader
+#markcxx/coco-downloader
 #drawio
 jgraph/drawio
 #navidrome
-deluan/navidrome
+#deluan/navidrome
 mereith/van-blog:latest
