@@ -69,7 +69,10 @@ whyour/qinglong:debian
 #vaultwarden/server
 
 # 兰空图床
-0xxb/lsky-pro
+#0xxb/lsky-pro
 
 # DPanel 可视化 docker 管理面板
-dpanel/dpanel
+#dpanel/dpanel
+
+# Vocechat
+privoce/vocechat-server
